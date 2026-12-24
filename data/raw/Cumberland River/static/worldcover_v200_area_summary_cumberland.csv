@@ -1,0 +1,8 @@
+basin,event_year,provenance_flag,worldcover_class,area_km2_approx,class_name,share_pct
+Cumberland_US,2010,proxy_2020_for_2010,10,50183.13282003191,Tree cover,63.66
+Cumberland_US,2010,proxy_2020_for_2010,30,17335.430870212982,Grassland,21.99
+Cumberland_US,2010,proxy_2020_for_2010,40,8371.849180404446,Cropland,10.62
+Cumberland_US,2010,proxy_2020_for_2010,50,1005.5509294621526,Built-up,1.28
+Cumberland_US,2010,proxy_2020_for_2010,60,97.72121369360636,Bare/sparse,0.12
+Cumberland_US,2010,proxy_2020_for_2010,80,1836.1937312182831,Permanent water,2.33
+Cumberland_US,2010,proxy_2020_for_2010,90,3.5110876025390625,Herbaceous wetland,0.0
