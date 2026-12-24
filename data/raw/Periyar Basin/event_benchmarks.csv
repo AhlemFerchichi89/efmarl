@@ -1,0 +1,28 @@
+object,quantity,value,unit,time,source
+Idukki,level,731.82,m,2018-08-10 00:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,inflow,649,m3/s,2018-08-10 00:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,spill,50,m3/s,2018-08-10 00:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,powerhouse release,115,m3/s,2018-08-10 00:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,level,732.16,m,2018-08-10 12:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,spill raised to,750,m3/s,2018-08-10 17:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,level,730.80,m,2018-08-13 18:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,level,730.88,m,2018-08-14 18:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,peak inflow,2532,m3/s,2018-08-15 22:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,release at inflow peak (1500 spill + 114 powerhouse),1614,m3/s,2018-08-15 22:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,reached FRL 732.43 m,732.43,m,2018-08-17 01:00 IST,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,daily mean inflow / release,1640 / 1100,m3/s,2018-08-15,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,daily mean inflow / release,~2000 / 1400,m3/s,2018-08-16,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,daily mean inflow / release,1440 / 1460,m3/s,2018-08-17,CWC (2018) Study Report: Kerala Floods of August 2018
+Mullaperiyar -> Idukki,daily mean / peak release,533 / 760,m3/s,2018-08-15,CWC (2018) Study Report: Kerala Floods of August 2018
+Mullaperiyar -> Idukki,daily mean / peak release,650 / 760,m3/s,2018-08-16,CWC (2018) Study Report: Kerala Floods of August 2018
+Mullaperiyar -> Idukki,daily mean / peak release,390 / 590,m3/s,2018-08-17,CWC (2018) Study Report: Kerala Floods of August 2018
+Idukki,15-17 Aug volumes: inflow / spill / powerhouse / absorbed,435 / 345 / 30 / ~60,MCM,2018-08-15..17,CWC (2018) Study Report: Kerala Floods of August 2018
+Idamalayar,"level (~97% full, no spill before)",168.06,m,2018-08-08,CWC (2018) Study Report: Kerala Floods of August 2018
+Idamalayar,peak inflow,1164,m3/s,2018-08-16,CWC (2018) Study Report: Kerala Floods of August 2018
+Idamalayar,release,963,m3/s,2018-08-16,CWC (2018) Study Report: Kerala Floods of August 2018 (Section 6; Findings give mean spill 1271)
+Idamalayar,inflow / release,1007 / 1272,m3/s,2018-08-17,CWC (2018) Study Report: Kerala Floods of August 2018
+Neeleswaram (control point),peak discharge,~8800,m3/s,2018-08-16 14:00-15:00 IST,"CWC (2018) Study Report: Kerala Floods of August 2018 (14:00 in Sec. 4.1, 15:00 in Findings)"
+Neeleswaram (control point),discharge,~8600,m3/s,2018-08-17,CWC (2018) Study Report: Kerala Floods of August 2018
+Neeleswaram (control point),maximum level 2018,12.4,m (EL),2018-08,CWC (2018) Study Report: Kerala Floods of August 2018
+Neeleswaram (control point),previous HFL,11.105,m (EL),1974-07-27,CWC (2018) Study Report: Kerala Floods of August 2018
+Neeleswaram (control point),3-day runoff volume,~1930,MCM,2018-08-15..17,CWC (2018) Study Report: Kerala Floods of August 2018

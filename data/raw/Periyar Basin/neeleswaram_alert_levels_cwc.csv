@@ -1,0 +1,3 @@
+station,river,warning_level_m,danger_level_m,source,note
+Neeleswaram,Periyar,9.00,10.00,"CWC flood forecasting table, KSEOC-KSDMA, 19/12/2026 12:00","current thresholds; confirm they were the same in Aug 2018 (2018 maximum 12.4 m, CWC report). Q_safe needs the CWC rating curve"
+Vandiperiyar,Periyar,794.20,795.20,same table,upstream station (Idukki district)

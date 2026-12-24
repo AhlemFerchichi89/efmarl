@@ -1,0 +1,7 @@
+sub_catchment,area_km2,simulator_series
+Mullaperiyar,637,q_in1 (upstream reservoir)
+Between Mullaperiyar and Idukki,605,q_lat (to Idukki)
+Idamalayar,472,part of q_loc (lateral dam to control point)
+Free Periyar,2362,part of q_loc
+Total (Table 8),4076,
+Periyar up to Neeleswaram (Table 4),4035,control point
