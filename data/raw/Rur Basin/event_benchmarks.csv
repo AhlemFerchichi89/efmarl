@@ -1,0 +1,16 @@
+object,quantity,value,unit,time,source
+Schwammenauel,spillway overflow start,,m3/s,2021-07-15 23:50 CEST,WVER overflow release; matches workbook benchmark
+Schwammenauel,spillway overflow,7,m3/s,time of overflow release,WVER overflow release
+Schwammenauel,bottom outlets,29,m3/s,time of overflow release,WVER overflow release
+Schwammenauel,power plant,30,m3/s,time of overflow release,WVER overflow release
+Urft,release via Heimbach power plant,17,m3/s,time of overflow release,WVER overflow release
+Schwammenauel,total release to lower Rur (kept <100),83,m3/s,time of overflow release,WVER overflow release
+Schwammenauel,overflow delayed by pre-release,up to 5,h,15 Jul 2021,WVER overflow release
+Obermaubach,discharge,113,m3/s,morning of overflow release,WVER overflow release
+Obermaubach,max discharge overnight (incl. Kall),<=125,m3/s,night before overflow release,WVER overflow release
+Urft,peak spillway overflow,up to 270,m3/s,night 14-15 Jul 2021,WVER overflow release; CONFLICTS with ~350 (workbook) and 220 design
+Urft,release,~30,m3/s,time of overflow release,WVER overflow release
+Juelich (control point),discharge,184,m3/s,morning of overflow release,WVER overflow release
+Wurm at Herzogenrath,discharge (peak ~60),~10,m3/s,time of overflow release,WVER overflow release
+Heimbach,discharge reduced,~80 -> ~50,m3/s,19 Jul 2021 afternoon,WVER update 19 Jul 21:00
+"Urft, Schwammenauel",spillway overflow ended,0,m3/s,before 19 Jul 2021 21:00,WVER update 19 Jul 21:00

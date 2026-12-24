@@ -1,0 +1,21 @@
+file,station,parameter,series,unit,ts_id,station_no,lat,lon,first,last,n
+Urfttalsperre_Abfluss_Q_gesamt_Tag_Mittel.csv,Urfttalsperre Abfluss,Abfluss,Q_gesamt_Tag.Mittel,m³/s,70656010,uf.1.2.4.5,50.603325,6.420083,2021-12-20,2026-12-18,1803
+Urfttalsperre_Zufluss_Tag_Mittel.csv,Urfttalsperre Zufluss,Abfluss,Tag.Mittel,m³/s,44373010,uf.2.3,50.595932,6.447429,2021-12-20,2026-12-18,1825
+Urfttalsperre_Klima_Tag_Summe.csv,Urfttalsperre Klima,Niederschlag,Tag.Summe,mm,38998010,uf.1.Klima,50.604210,6.420231,2021-12-20,2026-12-18,1825
+Urfttalsperre_Betriebsplan_Day_Cmd_Stauziel.csv,Urfttalsperre Betriebsplan,Wasserspiegel,Day.Cmd.Stauziel,mNN,97831010,Urfttalsperre_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Urfttalsperre_Betriebsplan_Day_Cmd_Vollstau.csv,Urfttalsperre Betriebsplan,Wasserspiegel,Day.Cmd.Vollstau,mNN,97838010,Urfttalsperre_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Urfttalsperre_Betriebsplan_Day_Cmd_h_chstes_Stauziel.csv,Urfttalsperre Betriebsplan,Wasserspiegel,Day.Cmd.höchstes.Stauziel,mNN,97841010,Urfttalsperre_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Urfttalsperre_OW_Tag_Mittel.csv,Urfttalsperre OW,Wasserspiegel,Tag.Mittel,mNN,97895010,uf.1,50.603647,6.420468,2021-12-20,2026-12-18,1825
+Urfttalsperre_OW_Tag_Mittel_seitWWJ2001.csv,Urfttalsperre OW,Wasserspiegel,Tag.Mittel.seitWWJ2001,mNN,97923010,uf.1,50.603647,6.420468,2021-12-20,2026-12-19,1825
+Rurtalsperre_Hauptsee_Abfluss_Tag_Mittel.csv,Rurtalsperre Hauptsee Abfluss,Abfluss,Tag.Mittel,m³/s,69175010,rt.4.5.7.8,50.637942,6.444579,2021-12-20,2026-12-19,1826
+Rurtalsperre_Obersee_Zufluss_Q_Summe_Tag_Mittel.csv,Rurtalsperre Obersee Zufluss,Abfluss,Q_Summe_Tag.Mittel,m³/s,70657010,rt.2.3,50.581267,6.378589,2021-12-20,2026-12-18,1825
+Rurtalsperre_Schwammenauel_Klima_Tag_Summe.csv,Rurtalsperre Schwammenauel Klima,Niederschlag,Tag.Summe,mm,45912010,rt.1.Klima,50.638605,6.442030,2021-12-20,2026-12-18,1825
+Rurtalsperre_Hauptsee_Betriebsplan_Day_Cmd_Stauziel.csv,Rurtalsperre Hauptsee Betriebsplan,Wasserspiegel,Day.Cmd.Stauziel,mNN,97861010,Hauptsee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Hauptsee_Betriebsplan_Day_Cmd_Vollstau.csv,Rurtalsperre Hauptsee Betriebsplan,Wasserspiegel,Day.Cmd.Vollstau,mNN,97862010,Hauptsee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Hauptsee_Betriebsplan_Day_Cmd_h_chstes_Stauziel.csv,Rurtalsperre Hauptsee Betriebsplan,Wasserspiegel,Day.Cmd.höchstes.Stauziel,mNN,97863010,Hauptsee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Hauptsee_OW_Tag_Mittel.csv,Rurtalsperre Hauptsee OW,Wasserspiegel,Tag.Mittel,mNN,97888010,rt.1.8,50.638983,6.440291,2021-12-20,2026-12-18,1825
+Rurtalsperre_Hauptsee_OW_Tag_Mittel_seitWWJ2001.csv,Rurtalsperre Hauptsee OW,Wasserspiegel,Tag.Mittel.seitWWJ2001,mNN,97920010,rt.1.8,50.638983,6.440291,2021-12-20,2026-12-19,1825
+Rurtalsperre_Obersee_Betriebsplan_Day_Cmd_Stauziel.csv,Rurtalsperre Obersee Betriebsplan,Wasserspiegel,Day.Cmd.Stauziel,mNN,97870010,Obersee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Obersee_Betriebsplan_Day_Cmd_Vollstau.csv,Rurtalsperre Obersee Betriebsplan,Wasserspiegel,Day.Cmd.Vollstau,mNN,97872010,Obersee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Obersee_Betriebsplan_Day_Cmd_h_chstes_Stauziel.csv,Rurtalsperre Obersee Betriebsplan,Wasserspiegel,Day.Cmd.höchstes.Stauziel,mNN,97874010,Obersee_Betriebsplan,,,2021-12-15,2027-12-19,2195
+Rurtalsperre_Obersee_OW_Tag_Mittel.csv,Rurtalsperre Obersee OW,Wasserspiegel,Tag.Mittel,mNN,97894010,rt.4.uf.1,50.6067,6.3884,2021-12-20,2026-12-18,1824

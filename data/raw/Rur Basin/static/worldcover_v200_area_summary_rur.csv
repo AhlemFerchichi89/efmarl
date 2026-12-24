@@ -1,0 +1,9 @@
+basin,event_year,provenance_flag,worldcover_class,area_km2_approx,class_name,share_pct
+Rur_Germany,2021,native_2021_ref,10,1167.3181633474362,Tree cover,38.14
+Rur_Germany,2021,native_2021_ref,20,0.0318174077148437,Shrubland,0.0
+Rur_Germany,2021,native_2021_ref,30,616.3016448599485,Grassland,20.14
+Rur_Germany,2021,native_2021_ref,40,956.0563974941984,Cropland,31.24
+Rur_Germany,2021,native_2021_ref,50,259.12820957754474,Built-up,8.47
+Rur_Germany,2021,native_2021_ref,60,41.06094203660089,Bare/sparse,1.34
+Rur_Germany,2021,native_2021_ref,80,20.366166472464684,Permanent water,0.67
+Rur_Germany,2021,native_2021_ref,90,0.1653768540039062,Herbaceous wetland,0.01
