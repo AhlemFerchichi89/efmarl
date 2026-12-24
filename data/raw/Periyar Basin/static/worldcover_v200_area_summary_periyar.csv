@@ -1,0 +1,10 @@
+basin,event_year,provenance_flag,worldcover_class,area_km2_approx,class_name,share_pct
+Periyar_India,2018,proxy_2020_for_2018,10,12613.22895443765,Tree cover,72.69
+Periyar_India,2018,proxy_2020_for_2018,20,6.527283652546712,Shrubland,0.04
+Periyar_India,2018,proxy_2020_for_2018,30,1328.4423055012353,Grassland,7.66
+Periyar_India,2018,proxy_2020_for_2018,40,836.1215672790095,Cropland,4.82
+Periyar_India,2018,proxy_2020_for_2018,50,346.7737540078056,Built-up,2.0
+Periyar_India,2018,proxy_2020_for_2018,60,5.347346678427543,Bare/sparse,0.03
+Periyar_India,2018,proxy_2020_for_2018,80,2056.858571796886,Permanent water,11.85
+Periyar_India,2018,proxy_2020_for_2018,90,154.2999006886958,Herbaceous wetland,0.89
+Periyar_India,2018,proxy_2020_for_2018,95,4.481835400390625,Mangroves,0.03
