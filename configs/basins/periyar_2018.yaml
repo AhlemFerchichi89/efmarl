@@ -1,0 +1,24 @@
+# Configuration II - Periyar Basin, India (August 2018). Table 1, Fig. 4(b).
+# !!! VERIFY values: replace with KSEB / Tamil Nadu WRD data or GRanD v1.3.
+name: Periyar
+event: "2018-08 Kerala flood"
+q_safe_m3s: 1500.0           # VERIFY: safe capacity at CWC Neeleswaram (2018 peak ~8800 m3/s; HFL 12.4 m vs 11.105 m in 1974)
+upstream:
+  name: Mullaperiyar Dam
+  v_active_mm3: 271.0         # CWC (2018) Table 6, live storage. GDW v1.0 (GRanD 5041) total 443.6 MCM, height 54 m, catchment 624 km2 - consistent
+  q_max_m3s: 3500.0           # VERIFY (TN WRD); CWC gives peak release to Idukki of 760 m3/s on 15-16 Aug 2018
+downstream:
+  name: Idukki Reservoir
+  v_active_mm3: 1460.0        # CWC (2018) Table 6, live storage = GDW v1.0 CAP_MIN 1460 (GRanD 5040; CAP_REP 2000; height 169 m; catchment 1 296 km2) - consistent; (gross ~1997 MCM at FRL 732.43 m; ~537 MCM at MDDL 694.94 m)
+  q_max_m3s: 5000.0           # VERIFY (Cheruthoni spillway design); observed max release 1614 m3/s, 15 Aug 22:00
+k_reach1_h: 6.0
+k_reach2_h: 10.0
+x_musk: 0.2
+hydrograph_csv: data/processed/periyar_2018_hourly.csv
+bulletins_jsonl: data/processed/periyar_2018_bulletins.jsonl
+extra: {station: "CWC Neeleswaram", verified: false,
+        local_to_control: "Idamalayar Dam releases (lateral inflow, Fig. 4b)"}
+scenarios:
+  - {id: D, type: reference}
+  - {id: E, type: uncoordinated_release, params: {hours: 6, start_before_peak: 24}}
+  - {id: F, type: misleading_text, params: {start_before_peak: 72, duration: 96}}

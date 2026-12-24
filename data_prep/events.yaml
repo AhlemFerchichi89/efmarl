@@ -1,0 +1,17 @@
+# Event windows and bounding boxes (lon_min, lat_min, lon_max, lat_max). Episode = 240 h.
+rur:
+  start_utc: "2021-07-10T00:00"      # 240 h window containing the 14-15 July 2021 peak
+  bbox: [6.0, 50.45, 6.65, 51.25]
+  era5_extra: [radolan]
+  dams: {upstream: "Urft", downstream: "Rurtalsperre Schwammenauel"}
+  control_point: {name: "downstream Rur gauge", lat: 50.92, lon: 6.36}   # approximate, check LANUV station
+periyar:
+  start_utc: "2018-08-08T00:00"
+  bbox: [76.3, 9.4, 77.3, 10.4]
+  dams: {upstream: "Mullaperiyar", downstream: "Idukki", lateral: "Idamalayar"}
+  control_point: {name: "CWC Neeleswaram", lat: 10.18, lon: 76.47}      # approximate
+cumberland:
+  start_utc: "2010-04-28T00:00"
+  bbox: [-87.1, 35.9, -85.6, 36.5]
+  dams: {upstream: "Cordell Hull", downstream: "Old Hickory", local: "J. Percy Priest"}
+  control_point: {name: "USGS 03431500 Nashville", lat: 36.168, lon: -86.778}

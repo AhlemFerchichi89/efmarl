@@ -1,0 +1,47 @@
+# Configuration I - Rur Basin, Germany (July 2021). Table 1, Fig. 4(a).
+# !!! Values marked VERIFY are approximate public figures used to make the code run.
+# !!! Replace them with the authority data used in the paper (WVER) / GRanD v1.3
+# !!! (data_prep/fill_from_grand.py) before producing any reported result.
+name: Rur
+event: "2021-07 flood"
+q_safe_m3s: 150.0            # VERIFY: safe channel capacity at the downstream Rur gauge
+upstream:
+  name: Urft Dam
+  # WVER fact sheet (user workbook, tab Dam_Parameters): full supply storage 45.51 Mm3 at 322.50 mNN,
+  # summer flood-retention space 3 Mm3, spillway design capacity (HHQ) 220 m3/s.
+  # CHECK: WVER reports ~350 m3/s peak overflow on 15 Jul 2021 (> 220 design value).
+  v_active_mm3: 45.51         # GDW v1.0 (GRanD 3237): 45.5 MCM, height 58 m, catchment 369 km2, main use flood control - consistent
+  q_max_m3s: 220.0
+  s_init: 0.934               # summer normal level = (45.51 - 3) / 45.51
+  s_alert: 0.934
+  s_warn: 0.95
+  s_crit: 0.99
+  s_max: 1.00                 # full supply level = spillway crest (overflow counted as failure)
+downstream:
+  name: Schwammenauel Dam
+  # WVER fact sheet: main lake 202.6 Mm3 (Obersee pre-dam > 16 Mm3 not included), summer
+  # flood-retention space 6 Mm3, spillway design capacity 450 m3/s.
+  v_active_mm3: 202.6         # GDW v1.0 (GRanD 3234): MAX 210.0 / REP 181.8 MCM, height 77 m, catchment 657 km2 - 202.6 lies between
+  q_max_m3s: 450.0
+  s_init: 0.970               # (202.6 - 6) / 202.6
+  s_alert: 0.970
+  s_warn: 0.98
+  s_crit: 0.995
+  s_max: 1.00
+k_reach1_h: 4.0               # Muskingum K from reach travel time (4-12 h in the paper)
+k_reach2_h: 8.0
+x_musk: 0.2
+hydrograph_csv: data/processed/rur_2021_hourly.csv
+bulletins_jsonl: data/processed/rur_2021_bulletins.jsonl
+# Operating plan (WVER Betriebsplan, 15 July value, identical 2022-2027; assumed valid in July 2021):
+#   Urft: Stauziel 321.06, Vollstau 322.50, hoechstes Stauziel 323.77 mNN
+#   Schwammenauel main lake: Stauziel 280.73, Vollstau 281.50, hoechstes Stauziel 282.14 mNN
+#   Obersee: Stauziel 279.60, Vollstau 281.84, hoechstes Stauziel 283.00 mNN
+# Converting these levels to normalised storage needs the level-storage curves (request from WVER).
+# Station coordinates (WVER metadata): Urft outflow 50.60333 N 6.42008 E; Rurtalsperre Hauptsee outflow 50.63794 N 6.44458 E
+extra: {station: "the downstream Rur gauge (Juelich)", verified: false,
+        lateral_to_R2: "local tributaries of the Rursee", local_to_control: "Kall/Inde inflows"}
+scenarios:
+  - {id: A, type: reference}
+  - {id: B, type: forecast_scale, params: {factor: 0.6}}
+  - {id: C, type: gauge_blackout, params: {hours_before_peak: 40, duration: 40}}

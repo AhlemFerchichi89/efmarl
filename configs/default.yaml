@@ -1,0 +1,78 @@
+# Implementation details - Section 4.2 of the manuscript (values unchanged),
+# plus the switches introduced in the revision (marked REVISION).
+seeds: [0, 1, 2, 3, 4]               # 5 independent training seeds
+val_seeds_offset: 1000               # validation episodes use seeds 1000+
+test_seeds_offset: 100000            # held-out test episodes use seeds 100000+ (disjoint)
+episodes: 1000                       # training episodes per configuration
+test_episodes_per_scenario: 100
+episode_hours: 240
+horizon_h: 48                        # H
+dq_frac: 0.05                        # |dQ| <= 0.05 Q_max per step
+
+evidence:
+  members: 51                        # K
+  n0: 3                              # prior weight N0
+  r_gauge: 0.90                      # r_G
+  gauge_upward_closure: true         # REVISION (R5-C1): common target over [t, t+H]
+  gauge_every_h: 3                   # REVISION (R1-C4): routine telemetry interval (1 = original)
+  forecast_every_h: 6
+  bulletin_every_h: 6
+  text_age_tau_h: 12                 # T
+  message_tc_h: 12                   # T_c
+  within_rule: pcr5
+  between_rule: cautious
+  order: FG_T                        # FG_T | FT_G | GT_F | dynamic (R3 order test)
+  text_numeric_rule: null            # null -> within_rule ; "cautious" (R3 dependence)
+  prompt_includes_numeric: false     # REVISION (R3): text evidence from text only
+  mapping: static                    # static | state_dependent (R3)
+reliability:
+  alpha_init: 0.95
+  alpha_min: 0.05
+  alpha_max: 0.95
+  lr: 0.05                           # eta_alpha
+  reference: counterfactual          # REVISION (R1-C3, R3, R5-C2) ; "realised" = original
+  fixed: false
+llm:
+  model: Qwen/Qwen2.5-1.5B-Instruct
+  revision: main                     # pin the commit hash you use and report it
+  n_samples: 5                       # N_s
+  n_samples_on_request: 10           # REVISION (R1-C4)
+  temperature: 0.70
+  top_p: 0.90
+  max_new_tokens: 200
+  max_retries: 2
+  cache_dir: cache/llm
+  zeta: {certain: null, likely: null, possible: null, unclear: null}   # fitted by scripts/calibrate_hedges.py
+decision:
+  rho: 0.70
+  beta_th: 0.40
+  beta_hard: 0.70
+  beta_pl: 0.90                      # REVISION (R3): plausibility mask
+  n_max_requests: 3
+  c_info: 0.05
+  lambda_g: 0.5
+  lambdas: [10, 2, 50, 1, 5, 0.1]
+  physical_masks: true               # REVISION (R3): h >= h_warn or fast-rising inflow forbids deferral
+  rising_rate: 0.05                  # normalised inflow increase per hour that forbids deferral
+agent:
+  gru_hidden: 128
+  actor_fc: [128, 64]
+  critic_fc: [512, 256]
+  critic_input: joint_obs            # Section 4.2: Q_i(o, a1, a2)
+  seq_len: 24                        # L
+  buffer: 200000
+  batch: 256
+  lr_actor: 1.0e-4
+  lr_critic: 1.0e-3
+  gamma: 0.99
+  tau: 0.005
+  noise_start: 0.1
+  noise_end: 0.01
+  gumbel_temp_start: 1.0
+  gumbel_temp_end: 0.5
+  warmup_steps: 2000
+  update_every: 2
+# ablation switches (defaults = full model)
+# decision.info_action: true            # false -> no information-seeking action
+# decision.request_gives_evidence: true # false -> "Hold-only" variant
+# decision.credibility: true            # false -> c_i = 1 (no credibility weighting)

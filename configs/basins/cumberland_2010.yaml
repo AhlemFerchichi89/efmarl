@@ -1,0 +1,30 @@
+# Configuration III - Cumberland River, USA (May 2010). Table 1, Fig. 4(c).
+# !!! VERIFY values: replace with USACE Nashville District data or GRanD v1.3.
+name: Cumberland
+event: "2010-05 Tennessee flood"
+q_safe_m3s: 3400.0           # VERIFY: ~flood-stage discharge at USGS 03431500 (Nashville)
+upstream:
+  name: Cordell Hull Dam
+  v_active_mm3: 383.0         # VERIFY: GDW v1.0 (GRanD 7318) gives NORMAL capacity 383.5 MCM, no max listed; height 28 m;
+                              #   catchment 20 894 km2; 36.2922 N, 85.9441 W. Active/surcharge storage: USACE water-control manual
+  q_max_m3s: 6000.0           # VERIFY
+downstream:
+  name: Old Hickory Dam
+  v_active_mm3: 672.0         # VERIFY: GDW v1.0 (GRanD 1768) MAX 672.2 / NORMAL 518.1 MCM -> ~154 MCM above normal pool;
+                              #   672 is TOTAL, not active. Height 30 m; catchment 30 199 km2; 36.2919 N, 86.6589 W
+  q_max_m3s: 8000.0           # VERIFY
+k_reach1_h: 12.0
+k_reach2_h: 6.0
+x_musk: 0.2
+hydrograph_csv: data/processed/cumberland_2010_hourly.csv
+bulletins_jsonl: data/processed/cumberland_2010_bulletins.jsonl
+extra: {station: "Nashville (USGS 03431500)", verified: false,
+        lateral_to_R2: "Caney Fork (Center Hill) and local inflow above Old Hickory",
+        local_to_control: "Stones River (J. Percy Priest Dam, Fig. 4c)",
+        # GDW v1.0: J. Percy Priest MAX 804.2 / NORMAL 249.2 MCM (flood-control share ~555 MCM), catchment 2 348 km2;
+        #           Center Hill (Caney Fork) MAX 2580.4 / NORMAL 1640.5 MCM, catchment 5 636 km2
+        }
+scenarios:
+  - {id: G, type: forecast_scale, params: {factor: 0.5, short_lead: true}}
+  - {id: H, type: degraded_text, params: {levels: 1, start_before_peak: 72, duration: 96}}
+  - {id: I, type: compound, params: {second_peak_delay: 72, ratio: 0.8}}

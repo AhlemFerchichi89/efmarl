@@ -1,0 +1,14 @@
+# Map each simulator series to the raw files you collected (time column in UTC ISO format).
+# factor converts units to m3/s (cfs -> 0.0283168). Use kind: storage_mcm to back-calculate inflow.
+rur:
+  q_in1: {file: data/raw/rur/urft_inflow.csv, time: time, value: value}          # WVER
+  q_lat: {file: data/raw/rur/rursee_lateral.csv}                                  # WVER / LANUV
+  q_loc: {file: data/raw/rur/local_to_control.csv}                                # LANUV NRW
+periyar:
+  q_in1: {file: data/raw/periyar/mullaperiyar_inflow.csv}                         # TN WRD / KSEB
+  q_lat: {file: data/raw/periyar/idukki_lateral.csv}                              # KSEB
+  q_loc: {file: data/raw/periyar/idamalayar_release_plus_local.csv}               # KSEB / CWC
+cumberland:
+  q_in1: {file: data/raw/cumberland/cordell_in.csv, factor: 1.0}                  # USACE CWMS (SI)
+  q_lat: {file: data/raw/cumberland/caney_fork_and_local.csv}                     # USACE / USGS
+  q_loc: {file: data/raw/cumberland/percy_priest_out.csv}                         # USACE CWMS
