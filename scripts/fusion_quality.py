@@ -43,6 +43,7 @@ def main():
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--tag", default="main")
     ap.add_argument("--llm", default="qwen", choices=["qwen", "test"])
+    ap.add_argument("--set", nargs="*", default=[], help="extra config overrides (sensitivity analysis)")  # NEW
     args = ap.parse_args()
     os.makedirs(f"results/{args.tag}", exist_ok=True)
     rows = []
@@ -50,7 +51,7 @@ def main():
     os.makedirs(preds_dir, exist_ok=True)
     for v in args.variants:
         method, ov = VARIANTS[v]
-        cfg = load_cfg(overrides=ov)
+        cfg = load_cfg(overrides=list(ov) + list(args.set))  # CHANGED
         interp = make_interpreter(cfg, args.llm)
         for b in args.basins:
             env, obs, scen, basin = build(b, method, cfg, interp)
