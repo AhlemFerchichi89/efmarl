@@ -65,6 +65,10 @@ def build(basin_key, method, cfg, interpreter):
         zeta = None
     if cfg["llm"].get("zeta_uniform"):                   # sensitivity: uncalibrated hedges
         zeta = {h: 1.0 for h in ("certain", "likely", "possible", "unclear")}
+    zs = cfg["llm"].get("zeta_scale")                      # NEW - sensitivity: +-20 % perturbation of the table
+    if zs not in (None, 1, 1.0):                                                              # NEW
+        base = zeta or {"certain": 0.9, "likely": 0.75, "possible": 0.5, "unclear": 0.25}     # NEW
+        zeta = {h: float(min(1.0, max(0.01, v * float(zs)))) for h, v in base.items()}        # NEW
     st = EvidenceSettings(n0=ev["n0"], r_gauge=ev["r_gauge"], gauge_upward=ev["gauge_upward_closure"],
                           text_tau_h=ev["text_age_tau_h"], horizon=cfg["horizon_h"],
                           n_samples=cfg["llm"]["n_samples"], n_samples_request=cfg["llm"]["n_samples_on_request"],
