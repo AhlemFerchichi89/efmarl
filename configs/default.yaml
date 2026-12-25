@@ -34,7 +34,7 @@ reliability:
   fixed: false
 llm:
   model: Qwen/Qwen2.5-1.5B-Instruct
-  revision: main                     # pin the commit hash you use and report it
+  revision: f73cfd58be7c44c3caabea717217251688cd47b1   # exact model version used in the paper (Hugging Face commit)
   n_samples: 5                       # N_s
   n_samples_on_request: 10           # REVISION (R1-C4)
   temperature: 0.70
@@ -76,3 +76,9 @@ agent:
 # decision.info_action: true            # false -> no information-seeking action
 # decision.request_gives_evidence: true # false -> "Hold-only" variant
 # decision.credibility: true            # false -> c_i = 1 (no credibility weighting)
+
+# Test-time corruptions (Reviewer 4 C2). Evaluation only: scripts/robustness.py sets them with --set.
+robustness:
+  gauge_dropout: 0.0
+  bulletin_delay_h: 0
+  bulletin_noise: false
