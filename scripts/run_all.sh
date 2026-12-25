@@ -41,6 +41,7 @@ for v in "${!AB[@]}"; do for b in $BASINS; do for s in $SEEDS; do
 done; done
   python scripts/evaluate.py --methods ours --tag abl_$v --set ${AB[$v]}
 done
+python scripts/make_ablation_table.py --variants no_text dempster yager no_inter pcr5_between fixed_rel no_info no_cred rho0   # Table 8
 python scripts/fusion_quality.py --tag ablation --variants full no_text dempster yager no_inter pcr5_between \
        fixed_rel realised_ref order_FT_G order_GT_F order_dynamic text_cautious prompt_numeric mapping_dynamic
 
