@@ -47,6 +47,7 @@ python scripts/fusion_quality.py --tag ablation --variants full no_text dempster
 
 # 4. sensitivity (Reviewer 4 C1): one-at-a-time, 3 seeds
 python scripts/sensitivity.py --seeds 0 1 2
+python scripts/make_sensitivity_table.py --seeds 0 1 2                        # Table 9, Figure 8
 
 # 5. leave-one-basin-out generalisation (Reviewers 3, 4)
 for test in $BASINS; do
